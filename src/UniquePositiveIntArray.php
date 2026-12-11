@@ -35,7 +35,7 @@ final class UniquePositiveIntArray implements \Countable, \IteratorAggregate, To
 		foreach ($data as $value) {
 			try {
 				$this->add(PositiveInt::from($value)->getValue());
-			} catch (InvalidTypeException) {
+			} catch (InvalidTypeException $e) {
 				throw InvalidTypeException::typeError('all members of array to be positive int', $value);
 			}
 		}

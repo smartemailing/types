@@ -2,15 +2,14 @@
 
 declare(strict_types = 1);
 
-namespace SmartEmailing\App\Features\Mcp\Shared;
+namespace SmartEmailing\Types;
 
-use SE20\Tests\BaseTestCase;
-use SmartEmailing\Types\InvalidTypeException;
 use Tester\Assert;
+use Tester\TestCase;
 
-$container = require __DIR__ . '/../../../../../tests/bootstrap.php';
+require __DIR__ . '/bootstrap.php';
 
-final class UniquePositiveIntArrayUnitTest extends BaseTestCase
+final class UniquePositiveIntArrayTest extends TestCase
 {
 
 	public function testReturnsPositiveIds(): void
@@ -52,4 +51,4 @@ final class UniquePositiveIntArrayUnitTest extends BaseTestCase
 
 }
 
-(new UniquePositiveIntArrayUnitTest($container))->run();
+(new UniquePositiveIntArrayTest())->run();
