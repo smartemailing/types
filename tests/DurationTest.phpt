@@ -148,7 +148,7 @@ final class DurationTest extends TestCase
 	/**
 	 * @return array<array{
 	 *     0: \SmartEmailing\Types\Duration,
-	 *     1: string
+	 *     1: string,
 	 * }>
 	 */
 	private function getTestDateTimeModifyData(): array
@@ -179,8 +179,8 @@ final class DurationTest extends TestCase
 	 *     0: \SmartEmailing\Types\Duration,
 	 *     1: array{
 	 *         value: int,
-	 *         unit: string
-	 *     }
+	 *         unit: string,
+	 *     },
 	 * }>
 	 */
 	private function getTestToArrayData(): array
